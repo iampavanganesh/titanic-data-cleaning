@@ -11,7 +11,7 @@ Cleaning the Titanic dataset to make it ready for machine learning.
 6. Standardized the numeric features (min-max normalization shown for comparison).
 
 ## Files
-- `Data_Cleaning_Preprocessing.ipynb`: code, outputs and interview answers
+- `Data_Cleaning_Preprocessing.ipynb`: code and outputs
 - `Titanic-Dataset.csv`: raw data
 - `Titanic-Cleaned.csv`: cleaned data
 
